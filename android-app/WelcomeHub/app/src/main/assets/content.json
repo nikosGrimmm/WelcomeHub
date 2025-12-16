@@ -1,0 +1,352 @@
+{
+  "hotel": {
+    "id": "crete-grand",
+    "name": {
+      "English": "Crete Grand Hotel",
+      "Ελληνικά": "Κρήτη Γκραντ Ξενοδοχείο"
+    },
+    "logo": "file:///android_asset/logo.png",
+    "theme": {
+      "primary": "#000000"
+    },
+    "contact": {
+      "phone": "+30 2810 123456",
+      "email": "nikosgrimm@gmail.com",
+      "formUrl": "https://welcomehub-hotel-contact-form.netlify.app/"
+    },
+    "greeting": {
+      "greeting": {
+        "English": "Welcome to Crete Grand Hotel!",
+        "Ελληνικά": "Καλώς ήρθατε στο Κρήτη Γκραντ Ξενοδοχείο!"
+      },
+      "image": "file:///android_asset/greeting.png"
+    },
+    "background": {
+      "image": "file:///android_asset/background.png"
+    },
+    "videoIntro": "asset:///WelcomeIntro.mp4",
+    "musicBackground": "asset:///background_music.mp3",
+    "roomNumber": "103"
+  },
+  "dining": [
+    {
+      "venueId": "main-restaurant",
+      "name": { "English": "Main Restaurant", "Ελληνικά": "Κεντρικό Εστιατόριο" },
+      "hours": [
+        { "days": {"English": "Monday-Sunday", "Ελληνικά": "Δευτέρα-Κυριακή"}, "open": "07:00", "close": "23:00" }
+      ],
+      "menu": [
+        {
+          "type": { "English": "Breakfast", "Ελληνικά": "Πρωινό" },
+          "items": [
+            {
+              "name": { "English": "Greek Yogurt with Honey", "Ελληνικά": "Ελληνικό Γιαούρτι με Μέλι" },
+              "price": 5.0
+            },
+            {
+              "name": { "English": "Fresh Orange Juice", "Ελληνικά": "Φυσικός Χυμός Πορτοκάλι" },
+              "price": 3.5
+            }
+          ],
+          "image": "file:///android_asset/greek_yogurt.png"
+        },
+        {
+          "type": { "English": "Dinner", "Ελληνικά": "Δείπνο" },
+          "items": [
+            {
+              "name": { "English": "Moussaka", "Ελληνικά": "Μουσακάς" },
+              "price": 10.0
+            },
+            {
+              "name": { "English": "Seafood Pasta", "Ελληνικά": "Μακαρόνια με θαλασσινά" },
+              "price": 12.5
+            }
+          ],
+          "image": "file:///android_asset/seafood_pasta.png"
+        }
+      ],
+      "image": "file:///android_asset/restaurant.png"
+    }
+  ],
+  "services": [
+    {
+      "serviceID": "spa",
+      "name": { "English": "Spa & Wellness", "Ελληνικά": "Σπα & Ευεξία" },
+      "description": {
+        "English": "Relax with massages, sauna and aromatherapy.",
+        "Ελληνικά": "Χαλαρώστε με μασάζ, σάουνα και αρωματοθεραπεία."
+      },
+      "hours": [
+        { "days": {"English": "Monday-Sunday", "Ελληνικά": "Δευτέρα-Κυριακή"}, "open": "07:00", "close": "23:00" }
+      ],
+      "image": "file:///android_asset/massage.png"
+    },
+    {
+      "serviceID": "gym",
+      "name": { "English": "Fitness Center", "Ελληνικά": "Γυμναστήριο" },
+      "description": {
+        "English": "Fully equipped gym open all day.",
+        "Ελληνικά": "Πλήρως εξοπλισμένο γυμναστήριο ανοιχτό όλη μέρα."
+      },
+      "hours": [
+        { "days": {"English": "Monday-Sunday", "Ελληνικά": "Δευτέρα-Κυριακή"}, "open": "07:00", "close": "23:00" }
+      ],
+      "image": "file:///android_asset/gym.jpg"
+    }
+  ],
+  "events": [
+    {
+      "eventID": "wine-tasting",
+      "title": { "English": "Cretan Wine Tasting", "Ελληνικά": "Γευσιγνωσία Κρητικών Κρασιών" },
+      "description": {
+        "English": "Join us to taste selected local wines every Friday evening.",
+        "Ελληνικά": "Δοκιμάστε επιλεγμένα κρητικά κρασιά κάθε Παρασκευή βράδυ."
+      },
+      "start": "2025-10-17T18:00:00+03:00",
+      "end": "2025-10-17T20:00:00+03:00",
+      "location": {
+        "English": "Main Lobby Bar",
+        "Ελληνικά": "Κεντρικό Μπαρ"
+      },
+      "image": "file:///android_asset/wine.jpg"
+    },
+    {
+      "eventID": "greek-night",
+      "title": { "English": "Greek Night", "Ελληνικά": "Ελληνική Βραδιά" },
+      "description": {
+        "English": "Traditional music, dance and food under the stars.",
+        "Ελληνικά": "Παραδοσιακή μουσική, χορός και φαγητό κάτω από τα αστέρια."
+      },
+      "start": "2025-10-18T20:00:00+03:00",
+      "end": "2025-10-18T23:00:00+03:00",
+      "location": {
+        "English": "Pool Area",
+        "Ελληνικά": "Πισίνα"
+      },
+      "image": "file:///android_asset/greeknight.jpg"
+    }
+  ],
+  "nearby": [
+    {
+      "id": "knossos",
+      "category": {
+        "English": "attraction",
+        "Ελληνικά": "αξιοθέατο"
+      },
+      "name": { "English": "Palace of Knossos", "Ελληνικά": "Ανάκτορο της Κνωσού" },
+      "description": {
+        "English": "Ancient Minoan palace just 5 km from Heraklion.",
+        "Ελληνικά": "Αρχαίο Μινωικό ανάκτορο μόλις 5 χλμ από το Ηράκλειο."
+      },
+      "distance": 5000,
+      "mapsUrl": "https://maps.google.com/?q=Knossos",
+      "hours": [
+        { "days": {"English": "Monday-Sunday", "Ελληνικά": "Δευτέρα-Κυριακή"}, "open": "08:00", "close": "20:00" }
+      ],
+      "lat": "35.29846566430681",
+      "lon": "25.159635714515602",
+      "image": "file:///android_asset/knossos_palace.jpg"
+    },
+    {
+      "id": "museum",
+      "category": {
+        "English": "museum",
+        "Ελληνικά": "μουσείο"
+      },
+      "name": { "English": "Archaeological Museum of Heraklion", "Ελληνικά": "Αρχαιολογικό Μουσείο Ηρακλείου" },
+      "description": {
+        "English": "One of the most important museums in Greece.",
+        "Ελληνικά": "Ένα από τα σημαντικότερα μουσεία της Ελλάδας."
+      },
+      "distance": 3000,
+      "mapsUrl": "https://maps.google.com/?q=Archaeological+Museum+Heraklion",
+      "hours": [
+        { "days": {"English": "Monday-Sunday", "Ελληνικά": "Δευτέρα-Κυριακή"}, "open": "09:00", "close": "18:00" }
+      ],
+      "lat": "35.3392026802053",
+      "lon": "25.13723107922585",
+      "image": "file:///android_asset/museum.jpg"
+    }
+  ],
+  "languages": ["English", "Ελληνικά"],
+  "tabTitles": {
+    "home": {
+      "English": "Home",
+      "Ελληνικά": "Αρχική"
+    },
+    "dining": {
+      "English": "Dining",
+      "Ελληνικά": "Εστιατόριο"
+    },
+    "services": {
+      "English": "Services",
+      "Ελληνικά": "Υπηρεσίες"
+    },
+    "events": {
+      "English": "Events",
+      "Ελληνικά": "Εκδηλώσεις"
+    },
+    "nearby": {
+      "English": "Nearby",
+      "Ελληνικά": "Αξιοθέατα κοντά"
+    }
+  },
+  "tabContent": {
+    "languages": {
+      "English": "Languages",
+      "Ελληνικά": "Γλώσσες"
+    },
+    "phone": {
+      "English": "Reception telephone",
+      "Ελληνικά": "Τηλέφωνο ρεσεψιόν"
+    },
+    "hours": {
+      "English": "Hours",
+      "Ελληνικά": "Ώρες"
+    },
+    "menu": {
+      "English": "Menu",
+      "Ελληνικά": "Μενού"
+    },
+    "section": {
+      "English": "Section",
+      "Ελληνικά": "Τμήμα"
+    },
+    "open": {
+      "English": "Open",
+      "Ελληνικά": "Ανοιχτά"
+    },
+    "to": {
+      "English": "to",
+      "Ελληνικά": "έως"
+    },
+    "location": {
+      "English": "Location",
+      "Ελληνικά": "Τοποθεσία"
+    },
+    "category": {
+      "English": "Category",
+      "Ελληνικά": "Κατηγορία"
+    },
+    "distance": {
+      "English": "Distance",
+      "Ελληνικά": "Απόσταση"
+    },
+    "meters": {
+      "English": "meters",
+      "Ελληνικά": "μέτρα"
+    },
+    "receptionContact": {
+      "English": "Contact Reception",
+      "Ελληνικά": "Επικοινωνία με ρεσεψιόν"
+    },
+    "roomNumber": {
+      "English": "Room Number",
+      "Ελληνικά": "Αριθμός δωματίου"
+    },
+    "messageCategory": {
+      "English": "Message Category",
+      "Ελληνικά": "Κατηγορία Μηνύματος"
+    },
+    "fillOut": {
+      "English": "Please fill out all fields",
+      "Ελληνικά": "Παρακαλώ συπμπληρώστε όλα τα πεδία"
+    },
+    "send": {
+      "English": "Send to Reception",
+      "Ελληνικά": "Αποστολή στην ρεσεψιόν"
+    },
+    "close": {
+      "English": "Close",
+      "Ελληνικά": "Κλείσε"
+    },
+    "scanQr": {
+      "English": "Scan QR to send message through your phone",
+      "Ελληνικά": "Σκανάρετε το QR για να στείλετε το μήνυμα μέσω τηλεφώνου"
+    },
+    "openCamera": {
+      "English": "Open camera or QR app to scan",
+      "Ελληνικά": "Ανοίξτε την κάμερα ή την εφαρμογή QR για να σκανάρετε"
+    },
+    "general": {
+      "English": "General",
+      "Ελληνικά": "Γενικό"
+    },
+    "roomService": {
+      "English": "Room Service",
+      "Ελληνικά": "Υπηρεσία δωματίου"
+    },
+    "order": {
+      "English": "Order",
+      "Ελληνικά": "Παραγγελία"
+    },
+    "booking": {
+      "English": "Booking",
+      "Ελληνικά": "Κράτηση"
+    },
+    "complaint": {
+      "English": "Complaint",
+      "Ελληνικά": "Παράπονο"
+    },
+    "scroll": {
+      "English": "(scroll down to see full pages)",
+      "Ελληνικά": "(Σύρετε προς τα κάτω για να δείτε ολόκληρες τις σελίδες)"
+    },
+    "noForm": {
+      "English": "No contact form provided. Please contact via telephone",
+      "Ελληνικά": "Η φόρμα δεν είναι διαθέσιμη. Παρακαλώ επικοινωνίστε μέσω τηλεφώνου"
+    },
+    "noBrowser": {
+      "English": "Browser app not found",
+      "Ελληνικά": "Δεν βρέθηκε εφαρμογή περιήγησης"
+    },
+    "switchLocation": {
+      "English": "Switch Location",
+      "Ελληνικά": "Αλλαγή τοποθεσίας"
+    },
+    "noDining": {
+      "English": "No available dining",
+      "Ελληνικά": "Δεν υπάρχουν διαθέσιμες επιλογές εστίασης",
+      "Deutsch": "Keine verfügbaren Gastronomieangebote",
+      "Français": "Aucune option de restauration disponible",
+      "Español": "No hay opciones de restauración disponibles",
+      "日本語": "利用可能な飲食サービスはありません"
+    },
+    "noServices": {
+      "English": "No available services",
+      "Ελληνικά": "Δεν υπάρχουν διαθέσιμες υπηρεσίες",
+      "Deutsch": "Keine verfügbaren Dienstleistungen",
+      "Français": "Aucun service disponible",
+      "Español": "No hay servicios disponibles",
+      "日本語": "利用可能なサービスはありません"
+    },
+    "noEvents": {
+      "English": "No available events",
+      "Ελληνικά": "Δεν υπάρχουν διαθέσιμες εκδηλώσεις",
+      "Deutsch": "Keine verfügbaren Veranstaltungen",
+      "Français": "Aucun événement disponible",
+      "Español": "No hay eventos disponibles",
+      "日本語": "利用可能なイベントはありません"
+    },
+    "noNearby": {
+      "English": "No available nearby points of interest",
+      "Ελληνικά": "Δεν υπάρχουν διαθέσιμα κοντινά αξιοθέατα",
+      "Deutsch": "Keine verfügbaren Sehenswürdigkeiten in der Nähe",
+      "Français": "Aucun point d’intérêt disponible à proximité",
+      "Español": "No hay puntos de interés cercanos disponibles",
+      "日本語": "近くに利用可能な観光スポットはありません"
+    },
+    "downloadApp": {
+      "English": "Download Android smartphone app",
+      "Ελληνικά": "Κατεβάστε την εφαρμογή για Android smartphone",
+      "Deutsch": "Android-Smartphone-App herunterladen",
+      "Français": "Télécharger l’application Android pour smartphone",
+      "Español": "Descargar la aplicación Android para smartphone",
+      "日本語": "Androidスマートフォン用アプリをダウンロード\n"
+    }
+  },
+  "contentUrl": "https://welcomehub-content.netlify.app/content.json",
+  "mobileDownloadUrl": "https://welcomehub-download.netlify.app/room-103.apk"
+}
+
+

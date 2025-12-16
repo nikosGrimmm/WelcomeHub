@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contact Reception</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <h1>Contact Reception</h1>
+        <form id="contactForm">
+
+            <label>
+                Room
+                <input id="room" name="room" class="readonly" readonly>
+            </label>
+
+            <label>
+                Category
+                <input id="category" name="category" class="readonly" readonly>
+            </label>
+
+            <label>
+                Message
+                <textarea id="message" name="message" rows="8" required></textarea>
+            </label>
+
+            <button type="submit">Send</button>
+            <div id="status" class="status"></div>
+        </form>
+        <script src="script.js"></script>
+    </body>
+</html>
